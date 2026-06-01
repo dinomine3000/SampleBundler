@@ -1,0 +1,21 @@
+ManifestFileVersion: 0
+UnityVersion: 6000.3.11f1
+CRC: 2696431984
+Hashes:
+  AssetFileHash:
+    serializedVersion: 2
+    Hash: fe6bd1ab87bc9a5fa5ba4886994ec220
+  TypeTreeHash:
+    serializedVersion: 2
+    Hash: 9a2ca7bdbd1871f7131daf57de908e0c
+  IncrementalBuildHash:
+    serializedVersion: 2
+    Hash: a8925fee6ff2e52446f35675e3e9cf8f
+HashAppended: 0
+ClassTypes:
+- Class: 83
+  Script: {instanceID: 0}
+SerializeReferenceClassIdentifiers: []
+Assets:
+- Assets/AssetBundles/SampleBundle/R80.wav
+Dependencies: []
