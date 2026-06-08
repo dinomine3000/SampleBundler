@@ -1,0 +1,15 @@
+ManifestFileVersion: 0
+UnityVersion: 6000.3.11f1
+CRC: 499578546
+HashAppended: 0
+AssetBundleManifest:
+  AssetBundleInfos:
+    Info_0:
+      Name: unifiedraytracing
+      Dependencies: {}
+    Info_1:
+      Name: ambisonicbeach
+      Dependencies: {}
+    Info_2:
+      Name: r80
+      Dependencies: {}
