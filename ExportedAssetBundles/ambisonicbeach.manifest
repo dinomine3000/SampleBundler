@@ -1,0 +1,21 @@
+ManifestFileVersion: 0
+UnityVersion: 6000.3.11f1
+CRC: 2457673517
+Hashes:
+  AssetFileHash:
+    serializedVersion: 2
+    Hash: 30b344a92691f5d24cd235734dd7784e
+  TypeTreeHash:
+    serializedVersion: 2
+    Hash: 9a2ca7bdbd1871f7131daf57de908e0c
+  IncrementalBuildHash:
+    serializedVersion: 2
+    Hash: 365dc0070c6b26b587ce03c200fb1b05
+HashAppended: 0
+ClassTypes:
+- Class: 83
+  Script: {instanceID: 0}
+SerializeReferenceClassIdentifiers: []
+Assets:
+- Assets/AssetBundles/SampleBundle/ambisonic beach with people.wav
+Dependencies: []
